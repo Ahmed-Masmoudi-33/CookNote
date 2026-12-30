@@ -1,0 +1,39 @@
+{
+  "expo": {
+    "name": "CookNote",
+    "slug": "cooknote",
+    "scheme": "cooknote",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "icon": "./assets/icon.png",
+    "android": {
+      "package": "tn.cooknote.mobile",
+      "permissions": ["android.permission.CAMERA"],
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/mark.png",
+        "backgroundColor": "#B94728"
+      }
+    },
+    "ios": {
+      "bundleIdentifier": "tn.cooknote.mobile",
+      "infoPlist": {
+        "NSCameraUsageDescription": "Photograph your dishes and scan recipe codes."
+      }
+    },
+    "plugins": [
+      "expo-router",
+      "expo-dev-client",
+      ["expo-image-picker", { "microphonePermission": false }],
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#FFF8EF",
+          "image": "./assets/icon.png",
+          "imageWidth": 110
+        }
+      ]
+    ],
+    "experiments": { "typedRoutes": true }
+  }
+}

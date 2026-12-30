@@ -1,0 +1,792 @@
+[
+  {
+    "id": "r-001",
+    "title": "Chakchouka",
+    "durationMin": 25,
+    "category": "Breakfast",
+    "servings": 2,
+    "difficulty": "Medium",
+    "image": "gpz67p1560458984.jpg",
+    "ingredients": [
+      {
+        "quantity": 2,
+        "unit": "pcs",
+        "name": "Eggs"
+      },
+      {
+        "quantity": 3,
+        "unit": "pcs",
+        "name": "Tomatoes"
+      },
+      {
+        "quantity": 1,
+        "unit": "pc",
+        "name": "Green pepper"
+      },
+      {
+        "quantity": 1,
+        "unit": "tbsp",
+        "name": "Olive oil"
+      },
+      {
+        "quantity": 1,
+        "unit": "tsp",
+        "name": "Harissa"
+      }
+    ],
+    "steps": [
+      "Soften sliced pepper in oil for 5 minutes. Add diced tomatoes and harissa.",
+      "Simmer until thick, make two wells and crack in the eggs. Cover until set."
+    ]
+  },
+  {
+    "id": "r-002",
+    "title": "Banana pancakes",
+    "durationMin": 15,
+    "category": "Breakfast",
+    "servings": 2,
+    "difficulty": "Easy",
+    "image": "sywswr1511383814.jpg",
+    "ingredients": [
+      {
+        "quantity": 1,
+        "unit": "pc",
+        "name": "Banana"
+      },
+      {
+        "quantity": 2,
+        "unit": "pcs",
+        "name": "Eggs"
+      },
+      {
+        "quantity": 60,
+        "unit": "g",
+        "name": "Oats"
+      },
+      {
+        "quantity": 1,
+        "unit": "tsp",
+        "name": "Oil"
+      }
+    ],
+    "steps": [
+      "Mash the banana. Whisk with eggs and finely ground oats.",
+      "Heat a lightly oiled pan. Cook small pancakes for about 2 minutes on each side."
+    ]
+  },
+  {
+    "id": "r-003",
+    "title": "French herb omelette",
+    "durationMin": 10,
+    "category": "Breakfast",
+    "servings": 2,
+    "difficulty": "Easy",
+    "image": "yvpuuy1511797244.jpg",
+    "ingredients": [
+      {
+        "quantity": 4,
+        "unit": "pcs",
+        "name": "Eggs"
+      },
+      {
+        "quantity": 1,
+        "unit": "tbsp",
+        "name": "Butter"
+      },
+      {
+        "quantity": 2,
+        "unit": "tbsp",
+        "name": "Parsley"
+      }
+    ],
+    "steps": [
+      "Beat the eggs with chopped parsley.",
+      "Melt butter over medium heat. Add eggs and gently pull the edges inward. Fold once set."
+    ]
+  },
+  {
+    "id": "r-004",
+    "title": "Toast & egg pockets",
+    "durationMin": 12,
+    "category": "Breakfast",
+    "servings": 2,
+    "difficulty": "Easy",
+    "image": "hqaejl1695738653.jpg",
+    "ingredients": [
+      {
+        "quantity": 4,
+        "unit": "slices",
+        "name": "Bread"
+      },
+      {
+        "quantity": 2,
+        "unit": "pcs",
+        "name": "Eggs"
+      },
+      {
+        "quantity": 40,
+        "unit": "g",
+        "name": "Cheese"
+      },
+      {
+        "quantity": 1,
+        "unit": "tsp",
+        "name": "Butter"
+      }
+    ],
+    "steps": [
+      "Beat eggs and pour into a buttered skillet. Press bread into the eggs.",
+      "When set, flip and add cheese. Fold into sandwiches and toast both sides."
+    ]
+  },
+  {
+    "id": "r-005",
+    "title": "Lablabi",
+    "durationMin": 20,
+    "category": "Starters",
+    "servings": 2,
+    "difficulty": "Easy",
+    "image": "x2fw9e1560460636.jpg",
+    "ingredients": [
+      {
+        "quantity": 400,
+        "unit": "g",
+        "name": "Cooked chickpeas"
+      },
+      {
+        "quantity": 2,
+        "unit": "cloves",
+        "name": "Garlic"
+      },
+      {
+        "quantity": 1,
+        "unit": "tsp",
+        "name": "Cumin"
+      },
+      {
+        "quantity": 400,
+        "unit": "ml",
+        "name": "Water"
+      },
+      {
+        "quantity": 2,
+        "unit": "slices",
+        "name": "Bread"
+      },
+      {
+        "quantity": 1,
+        "unit": "tbsp",
+        "name": "Harissa"
+      },
+      {
+        "quantity": 1,
+        "unit": "pc",
+        "name": "Lemon"
+      }
+    ],
+    "steps": [
+      "Simmer chickpeas with water, crushed garlic and cumin for 15 minutes.",
+      "Tear bread into bowls. Ladle in the broth and finish with harissa and lemon juice."
+    ]
+  },
+  {
+    "id": "r-006",
+    "title": "Velvety tomato soup",
+    "durationMin": 25,
+    "category": "Starters",
+    "servings": 2,
+    "difficulty": "Medium",
+    "image": "stpuws1511191310.jpg",
+    "ingredients": [
+      {
+        "quantity": 400,
+        "unit": "g",
+        "name": "Tomatoes"
+      },
+      {
+        "quantity": 1,
+        "unit": "pc",
+        "name": "Onion"
+      },
+      {
+        "quantity": 300,
+        "unit": "ml",
+        "name": "Vegetable stock"
+      },
+      {
+        "quantity": 40,
+        "unit": "ml",
+        "name": "Cream"
+      }
+    ],
+    "steps": [
+      "Chop tomatoes and onion. Simmer in the stock for 20 minutes.",
+      "Blend until smooth and swirl in the cream."
+    ]
+  },
+  {
+    "id": "r-007",
+    "title": "Carrot & cumin soup",
+    "durationMin": 30,
+    "category": "Starters",
+    "servings": 2,
+    "difficulty": "Medium",
+    "image": "jcr46d1614763831.jpg",
+    "ingredients": [
+      {
+        "quantity": 350,
+        "unit": "g",
+        "name": "Carrots"
+      },
+      {
+        "quantity": 1,
+        "unit": "tsp",
+        "name": "Cumin"
+      },
+      {
+        "quantity": 500,
+        "unit": "ml",
+        "name": "Vegetable stock"
+      },
+      {
+        "quantity": 1,
+        "unit": "tbsp",
+        "name": "Olive oil"
+      }
+    ],
+    "steps": [
+      "Slice carrots and sauté with cumin in olive oil.",
+      "Add stock and simmer until tender. Blend smooth."
+    ]
+  },
+  {
+    "id": "r-008",
+    "title": "Sesame cucumber salad",
+    "durationMin": 10,
+    "category": "Starters",
+    "servings": 2,
+    "difficulty": "Easy",
+    "image": "93iok31766436070.jpg",
+    "ingredients": [
+      {
+        "quantity": 2,
+        "unit": "pcs",
+        "name": "Cucumbers"
+      },
+      {
+        "quantity": 1,
+        "unit": "tbsp",
+        "name": "Vinegar"
+      },
+      {
+        "quantity": 1,
+        "unit": "tbsp",
+        "name": "Soy sauce"
+      },
+      {
+        "quantity": 2,
+        "unit": "tsp",
+        "name": "Sesame seeds"
+      }
+    ],
+    "steps": [
+      "Slice cucumbers thinly and toss with vinegar and soy sauce.",
+      "Rest for 5 minutes. Sprinkle with toasted sesame seeds."
+    ]
+  },
+  {
+    "id": "r-009",
+    "title": "Kafteji",
+    "durationMin": 40,
+    "category": "Mains",
+    "servings": 2,
+    "difficulty": "Medium",
+    "image": "1bsv1q1560459826.jpg",
+    "ingredients": [
+      {
+        "quantity": 2,
+        "unit": "pcs",
+        "name": "Potatoes"
+      },
+      {
+        "quantity": 2,
+        "unit": "pcs",
+        "name": "Peppers"
+      },
+      {
+        "quantity": 2,
+        "unit": "pcs",
+        "name": "Tomatoes"
+      },
+      {
+        "quantity": 2,
+        "unit": "pcs",
+        "name": "Eggs"
+      },
+      {
+        "quantity": 3,
+        "unit": "tbsp",
+        "name": "Olive oil"
+      },
+      {
+        "quantity": 1,
+        "unit": "tsp",
+        "name": "Caraway"
+      }
+    ],
+    "steps": [
+      "Dice the vegetables. Pan-fry potatoes in oil until tender, then soften peppers and tomatoes separately.",
+      "Cook eggs until set. Chop everything together and season with caraway."
+    ]
+  },
+  {
+    "id": "r-010",
+    "title": "Chicken couscous",
+    "durationMin": 35,
+    "category": "Mains",
+    "servings": 2,
+    "difficulty": "Medium",
+    "image": "qxytrx1511304021.jpg",
+    "ingredients": [
+      {
+        "quantity": 160,
+        "unit": "g",
+        "name": "Instant couscous"
+      },
+      {
+        "quantity": 200,
+        "unit": "g",
+        "name": "Cooked chicken"
+      },
+      {
+        "quantity": 200,
+        "unit": "ml",
+        "name": "Stock"
+      },
+      {
+        "quantity": 1,
+        "unit": "pc",
+        "name": "Carrot"
+      },
+      {
+        "quantity": 100,
+        "unit": "g",
+        "name": "Cooked chickpeas"
+      },
+      {
+        "quantity": 1,
+        "unit": "tsp",
+        "name": "Cumin"
+      }
+    ],
+    "steps": [
+      "Simmer diced carrot with stock and cumin until tender. Add chickpeas and shredded chicken and heat through.",
+      "Pour over couscous. Cover for 5 minutes, then fluff with a fork."
+    ]
+  },
+  {
+    "id": "r-011",
+    "title": "Mediterranean pasta",
+    "durationMin": 20,
+    "category": "Mains",
+    "servings": 2,
+    "difficulty": "Easy",
+    "image": "wvqpwt1468339226.jpg",
+    "ingredients": [
+      {
+        "quantity": 180,
+        "unit": "g",
+        "name": "Pasta"
+      },
+      {
+        "quantity": 2,
+        "unit": "pcs",
+        "name": "Tomatoes"
+      },
+      {
+        "quantity": 50,
+        "unit": "g",
+        "name": "Olives"
+      },
+      {
+        "quantity": 60,
+        "unit": "g",
+        "name": "Feta"
+      },
+      {
+        "quantity": 1,
+        "unit": "tbsp",
+        "name": "Olive oil"
+      }
+    ],
+    "steps": [
+      "Boil pasta according to the packet and drain.",
+      "Toss with diced tomatoes, olives, crumbled feta and oil. Serve warm or chilled."
+    ]
+  },
+  {
+    "id": "r-012",
+    "title": "Lentils with tahini",
+    "durationMin": 15,
+    "category": "Mains",
+    "servings": 2,
+    "difficulty": "Easy",
+    "image": "vpxyqt1511464175.jpg",
+    "ingredients": [
+      {
+        "quantity": 350,
+        "unit": "g",
+        "name": "Cooked lentils"
+      },
+      {
+        "quantity": 2,
+        "unit": "tbsp",
+        "name": "Tahini"
+      },
+      {
+        "quantity": 1,
+        "unit": "pc",
+        "name": "Lemon"
+      },
+      {
+        "quantity": 1,
+        "unit": "clove",
+        "name": "Garlic"
+      },
+      {
+        "quantity": 3,
+        "unit": "tbsp",
+        "name": "Water"
+      }
+    ],
+    "steps": [
+      "Whisk tahini, lemon juice, water and crushed garlic until creamy.",
+      "Heat the lentils gently and fold in the dressing."
+    ]
+  },
+  {
+    "id": "r-013",
+    "title": "Tuna & egg brik",
+    "durationMin": 20,
+    "category": "Snacks",
+    "servings": 2,
+    "difficulty": "Advanced",
+    "image": "2dsltq1560461468.jpg",
+    "ingredients": [
+      {
+        "quantity": 2,
+        "unit": "sheets",
+        "name": "Malsouka"
+      },
+      {
+        "quantity": 100,
+        "unit": "g",
+        "name": "Tuna"
+      },
+      {
+        "quantity": 2,
+        "unit": "pcs",
+        "name": "Eggs"
+      },
+      {
+        "quantity": 2,
+        "unit": "tbsp",
+        "name": "Parsley"
+      },
+      {
+        "quantity": 3,
+        "unit": "tbsp",
+        "name": "Oil"
+      }
+    ],
+    "steps": [
+      "Divide drained tuna and chopped parsley over the pastry. Add an egg to each and fold into triangles.",
+      "Shallow-fry in hot oil on both sides until crisp and the eggs are cooked. Drain on paper."
+    ]
+  },
+  {
+    "id": "r-014",
+    "title": "Lemon hummus",
+    "durationMin": 10,
+    "category": "Snacks",
+    "servings": 2,
+    "difficulty": "Easy",
+    "image": "gpon5u1763801180.jpg",
+    "ingredients": [
+      {
+        "quantity": 240,
+        "unit": "g",
+        "name": "Cooked chickpeas"
+      },
+      {
+        "quantity": 2,
+        "unit": "tbsp",
+        "name": "Tahini"
+      },
+      {
+        "quantity": 1,
+        "unit": "pc",
+        "name": "Lemon"
+      },
+      {
+        "quantity": 1,
+        "unit": "clove",
+        "name": "Garlic"
+      },
+      {
+        "quantity": 2,
+        "unit": "tbsp",
+        "name": "Olive oil"
+      },
+      {
+        "quantity": 3,
+        "unit": "tbsp",
+        "name": "Water"
+      }
+    ],
+    "steps": [
+      "Blend chickpeas, tahini, lemon juice, garlic and water until smooth.",
+      "Spoon into a bowl and drizzle with olive oil."
+    ]
+  },
+  {
+    "id": "r-015",
+    "title": "Crispy falafel",
+    "durationMin": 35,
+    "category": "Snacks",
+    "servings": 2,
+    "difficulty": "Advanced",
+    "image": "u5e9qq1763795441.jpg",
+    "ingredients": [
+      {
+        "quantity": 250,
+        "unit": "g",
+        "name": "Soaked dried chickpeas"
+      },
+      {
+        "quantity": 1,
+        "unit": "pc",
+        "name": "Onion"
+      },
+      {
+        "quantity": 2,
+        "unit": "cloves",
+        "name": "Garlic"
+      },
+      {
+        "quantity": 30,
+        "unit": "g",
+        "name": "Parsley"
+      },
+      {
+        "quantity": 1,
+        "unit": "tsp",
+        "name": "Cumin"
+      },
+      {
+        "quantity": 3,
+        "unit": "tbsp",
+        "name": "Oil"
+      }
+    ],
+    "steps": [
+      "Drain overnight-soaked chickpeas. Pulse with onion, garlic, parsley and cumin into coarse crumbs.",
+      "Shape into thin patties. Fry in oil over medium heat until deeply golden and cooked through."
+    ]
+  },
+  {
+    "id": "r-016",
+    "title": "Potato open toast",
+    "durationMin": 20,
+    "category": "Snacks",
+    "servings": 2,
+    "difficulty": "Easy",
+    "image": "wooxjq1784663522.jpg",
+    "ingredients": [
+      {
+        "quantity": 2,
+        "unit": "slices",
+        "name": "Rye bread"
+      },
+      {
+        "quantity": 2,
+        "unit": "pcs",
+        "name": "Potatoes"
+      },
+      {
+        "quantity": 2,
+        "unit": "tbsp",
+        "name": "Yogurt"
+      },
+      {
+        "quantity": 1,
+        "unit": "tbsp",
+        "name": "Chives"
+      }
+    ],
+    "steps": [
+      "Slice potatoes and boil until fork tender. Drain.",
+      "Toast bread, spread with yogurt and top with potato slices and chopped chives."
+    ]
+  },
+  {
+    "id": "r-017",
+    "title": "Tunisian orange cake",
+    "durationMin": 45,
+    "category": "Desserts",
+    "servings": 4,
+    "difficulty": "Medium",
+    "image": "y4jpgq1560459207.jpg",
+    "ingredients": [
+      {
+        "quantity": 120,
+        "unit": "g",
+        "name": "Flour"
+      },
+      {
+        "quantity": 1,
+        "unit": "pc",
+        "name": "Orange"
+      },
+      {
+        "quantity": 2,
+        "unit": "pcs",
+        "name": "Eggs"
+      },
+      {
+        "quantity": 70,
+        "unit": "g",
+        "name": "Sugar"
+      },
+      {
+        "quantity": 60,
+        "unit": "ml",
+        "name": "Oil"
+      },
+      {
+        "quantity": 1,
+        "unit": "tsp",
+        "name": "Baking powder"
+      }
+    ],
+    "steps": [
+      "Heat oven to 180°C. Whisk eggs with sugar, oil, orange zest and juice. Fold in flour and baking powder.",
+      "Pour into a small lined cake tin. Bake for 30–35 minutes until a skewer comes out clean."
+    ]
+  },
+  {
+    "id": "r-018",
+    "title": "Cashew ghrayba",
+    "durationMin": 30,
+    "category": "Desserts",
+    "servings": 4,
+    "difficulty": "Medium",
+    "image": "t3r3ka1560461972.jpg",
+    "ingredients": [
+      {
+        "quantity": 80,
+        "unit": "g",
+        "name": "Ground cashews"
+      },
+      {
+        "quantity": 90,
+        "unit": "g",
+        "name": "Flour"
+      },
+      {
+        "quantity": 50,
+        "unit": "g",
+        "name": "Icing sugar"
+      },
+      {
+        "quantity": 60,
+        "unit": "ml",
+        "name": "Oil"
+      }
+    ],
+    "steps": [
+      "Heat oven to 160°C. Combine dry ingredients and rub in oil until a soft dough forms.",
+      "Shape small rounds on a lined tray. Bake for 15 minutes and cool before moving."
+    ]
+  },
+  {
+    "id": "r-019",
+    "title": "Berry brownies",
+    "durationMin": 35,
+    "category": "Desserts",
+    "servings": 4,
+    "difficulty": "Medium",
+    "image": "yypvst1511386427.jpg",
+    "ingredients": [
+      {
+        "quantity": 100,
+        "unit": "g",
+        "name": "Dark chocolate"
+      },
+      {
+        "quantity": 60,
+        "unit": "g",
+        "name": "Butter"
+      },
+      {
+        "quantity": 1,
+        "unit": "pc",
+        "name": "Egg"
+      },
+      {
+        "quantity": 50,
+        "unit": "g",
+        "name": "Sugar"
+      },
+      {
+        "quantity": 45,
+        "unit": "g",
+        "name": "Flour"
+      },
+      {
+        "quantity": 60,
+        "unit": "g",
+        "name": "Raspberries"
+      }
+    ],
+    "steps": [
+      "Heat oven to 180°C. Melt chocolate with butter and cool slightly. Beat in egg and sugar.",
+      "Fold in flour and berries. Spread in a small lined tin and bake for 22–25 minutes."
+    ]
+  },
+  {
+    "id": "r-020",
+    "title": "Banana fritters",
+    "durationMin": 15,
+    "category": "Desserts",
+    "servings": 4,
+    "difficulty": "Easy",
+    "image": "ul2uy31764794321.jpg",
+    "ingredients": [
+      {
+        "quantity": 2,
+        "unit": "pcs",
+        "name": "Bananas"
+      },
+      {
+        "quantity": 70,
+        "unit": "g",
+        "name": "Flour"
+      },
+      {
+        "quantity": 1,
+        "unit": "tsp",
+        "name": "Cinnamon"
+      },
+      {
+        "quantity": 2,
+        "unit": "tbsp",
+        "name": "Oil"
+      }
+    ],
+    "steps": [
+      "Mash ripe bananas and mix with flour and cinnamon.",
+      "Drop spoonfuls into a lightly oiled hot pan. Flatten and fry until golden on both sides."
+    ]
+  }
+]
